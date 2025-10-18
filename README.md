@@ -43,11 +43,37 @@
 - Таблица сравнения метрик для трех моделей
 - Выводы: SVD показывает лучшие результаты, гибридная система обеспечивает баланс
 
-## Окружение
-- Python виртуальное окружение: `netflix_venv`
-- Зависимости: pandas, scikit-learn, scipy
+## Установка и запуск
 
-## Запуск
+### На Ubuntu с Python 3
+
+1. Клонируйте репозиторий:
+```bash
+git clone <repository-url>
+cd int_sys_lab_2
+```
+
+2. Создайте виртуальное окружение:
+```bash
+python3 -m venv netflix_venv
+```
+
+3. Активируйте виртуальное окружение:
 ```bash
 source netflix_venv/bin/activate
+```
+
+4. Установите зависимости:
+```bash
+pip install -r requirements.txt
+```
+
+5. Запустите нужный скрипт:
+```bash
 python <filename>.py
+```
+
+### Зависимости
+- pandas==2.3.3
+- scipy==1.16.2
+- scikit-learn==1.7.2
